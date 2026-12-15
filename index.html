@@ -1729,6 +1729,34 @@ body{overflow-x:clip;}
 .pag-obs{display:block;width:100%;margin-top:10px;padding:9px 12px;border-radius:10px;border:1px solid var(--navy-line);background:rgba(20,38,47,.7);color:var(--cream);font:400 .85rem 'Source Sans 3',sans-serif;}
 .pag-obs:focus{outline:2px solid var(--gold-light);outline-offset:1px;}
 .pag-aviso{margin:8px 0 0;min-height:1.2em;font-size:.85rem;color:#E8B9A5;}
+/* Painel de pagamento de honorários — 3 passos */
+.pag-wiz{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:14px;}
+.pag-wiz .pag-passo{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(211,174,132,.35);border-radius:14px;padding:16px 18px;}
+.pag-wiz .pag-num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--navy-deep);font:700 .95rem 'Source Sans 3',sans-serif;display:flex;align-items:center;justify-content:center;margin-top:2px;}
+.pag-wiz .pag-passo-corpo{flex:1;min-width:0;}
+.pag-wiz .pag-passo-corpo h5{margin:0 0 10px;color:#fff;font:600 1.08rem 'Fraunces',Georgia,serif;letter-spacing:0;text-transform:none;}
+.pag-wiz .pag-valor-campo{max-width:320px;}
+.pag-wiz .pag-valor-campo input{font-size:1.25rem;}
+.pag-wiz .pag-chips button{font-size:.88rem;padding:9px 13px;color:#F4EFE5;border-color:rgba(211,174,132,.45);}
+.pag-wiz .pag-chips button.sel{background:var(--gold);color:var(--navy-deep);border-color:var(--gold);}
+.pag-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;}
+.pag-tile{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:var(--navy-deep);border:1px solid rgba(211,174,132,.4);border-radius:12px;padding:12px 14px;color:#fff;cursor:pointer;font:inherit;transition:border-color .2s,background .2s;}
+.pag-tile:hover{border-color:var(--gold-light);background:#1b3340;}
+.pag-tile.dest{border-color:var(--gold);}
+.pag-tile.sel{background:linear-gradient(135deg,#D3AE84,#AD815B);color:var(--navy-deep);border-color:transparent;}
+.pag-tile.sel small{color:#2a3a41;}
+.pag-tile:disabled{opacity:.6;cursor:wait;}
+.pag-tile-ico{flex:none;width:38px;height:38px;border-radius:10px;background:rgba(211,174,132,.16);display:flex;align-items:center;justify-content:center;color:var(--gold-light);}
+.pag-tile.sel .pag-tile-ico{background:rgba(20,38,47,.15);color:var(--navy-deep);}
+.pag-tile-ico svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;}
+.pag-tile-tx{display:flex;flex-direction:column;gap:2px;min-width:0;}
+.pag-tile-tx b{font:700 1rem 'Source Sans 3',sans-serif;}
+.pag-tile-tx small{font:400 .82rem/1.3 'Source Sans 3',sans-serif;color:#C9D3D6;}
+.pag-wiz .pag-detalhe{flex:none;}
+.pag-vazio{color:#C9D3D6 !important;margin:0 !important;font-size:.92rem;}
+.nl-valor{flex-wrap:wrap;} .nl-valor p{margin:4px 0 0;font-size:.92rem;color:#44555D;} .nl-valor b{font-family:'Fraunces',serif;font-size:1.6rem;color:var(--navy-deep);}
+@media (max-width:520px){ .pag-wiz .pag-passo{padding:14px 12px;gap:10px;} .pag-tiles{grid-template-columns:1fr;} }
+
 
 /* ---------- Seja parceiro · estilo "Cadastre-se" ---------- */
 .parc-cad{background:var(--navy-deep);color:var(--cream);border-radius:20px;padding:44px clamp(18px,4vw,40px) 34px;margin-top:10px;}
@@ -1742,6 +1770,22 @@ body{overflow-x:clip;}
 .parc-cad-rodape{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:8px;}
 .parc-cad-rodape p{color:var(--cream-2);font-size:.85rem;font-style:italic;margin:0;max-width:430px;}
 .parc-cad-entrar{text-align:center;color:var(--cream-2);margin:24px 0 0;font-size:.95rem;} .parc-cad-entrar a{color:var(--gold-light);}
+/* Cadastro de advogado parceiro: fundo claro, letras escuras e campos bem visíveis */
+.parc-cad{background:#fff;color:#1B2A2F;border:1px solid #E1D6BF;box-shadow:0 18px 50px rgba(20,38,47,.10);}
+.parc-cad .detalhe-kicker{color:#8A5A34 !important;font-weight:700;}
+.parc-cad-topo h1{color:#14262F;}
+.parc-cad-intro,.parc-cad-topo p{color:#3C4E56;font-size:1.02rem;line-height:1.6;}
+.parc-cad .cadastro-step .step-label{color:#8A5A34;}
+.parc-cad .cadastro-card{background:#FBF8F1;border:1px solid #E1D6BF;border-top:3px solid var(--gold);}
+.parc-cad .cadastro-card .checkout-field label{color:#14262F;font-size:.8rem;font-weight:700;}
+.parc-cad .cadastro-card .checkout-field input,.parc-cad .cadastro-card .checkout-field textarea{background:#fff;border:1.5px solid #BFB299;color:#14262F;font-size:1rem;}
+.parc-cad .cadastro-card .checkout-field input::placeholder,.parc-cad .cadastro-card .checkout-field textarea::placeholder{color:#6B787E;}
+.parc-cad .cadastro-card .checkout-field input:focus,.parc-cad .cadastro-card .checkout-field textarea:focus{outline:2px solid rgba(173,129,91,.45);outline-offset:1px;border-color:#AD815B;}
+.parc-cad .form-aceite{color:#2B3B42;font-size:.92rem;} .parc-cad .form-aceite a{color:#7A4F2A;font-weight:600;}
+.parc-cad-rodape p{color:#3C4E56;font-style:normal;font-size:.9rem;}
+.parc-cad-entrar{color:#3C4E56;} .parc-cad-entrar a{color:#7A4F2A;font-weight:600;text-decoration:underline;}
+.parc-cad .checkout-erro{color:#A0301E;}
+
 .parc-cad .servico-bloco{margin-top:8px;}
 @media (max-width:640px){ .parc-cad-rodape .btn{width:100%;justify-content:center;} }
 /* cabeçalho recolhe ao rolar para baixo e volta ao rolar para cima */
@@ -1801,6 +1845,10 @@ header.header-oculto{transform:translate3d(0,-110%,0);transition:transform .35s 
 .redes-qr{text-align:center;background:#fff;color:#1c2429;border-radius:18px;padding:20px 18px;position:sticky;top:120px;}
 .qr-caixa{width:100%;max-width:200px;margin:0 auto 12px;aspect-ratio:1;} .qr-caixa svg{width:100%;height:100%;display:block;}
 .redes-qr b{display:block;font-family:'Fraunces',serif;font-size:1.1rem;} .redes-qr p{margin:4px 0 14px;font-size:.88rem;color:#55656e;} .redes-qr .btn{width:100%;justify-content:center;padding:11px 14px;}
+.onde-qr{display:flex;gap:clamp(18px,3vw,32px);align-items:center;background:#fff;border:1px solid #E6DECB;border-radius:18px;padding:22px clamp(18px,3vw,30px);margin:18px 0 6px;}
+.onde-qr .qr-caixa{flex:0 0 170px;max-width:170px;margin:0;}
+.onde-qr-txt h3{margin:0 0 6px;font-size:1.15rem;color:#14262F;} .onde-qr-txt p{margin:0 0 14px;color:#4A5A62;font-size:.95rem;max-width:52ch;}
+@media (max-width:560px){ .onde-qr{flex-direction:column;text-align:center;} .onde-qr .qr-caixa{flex-basis:auto;width:180px;} }
 @media (max-width:820px){ .redes-pg{grid-template-columns:1fr;} .redes-qr{position:static;max-width:300px;margin:0 auto;width:100%;} }
 
 /* v41: fluidez. Sem desfoque de fundo sobre conteúdo em movimento; cada camada da ponte vira uma camada própria da placa de vídeo;
@@ -1951,7 +1999,7 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
         <rect x="1" y="1" width="46" height="46" rx="2" stroke="#AD815B" stroke-width="1.4"/>
         <path d="M24 10v22M17 14h14M13 17l-5 8a5 5 0 0010 0l-5-8zM35 17l-5 8a5 5 0 0010 0l-5-8zM8 25h10M30 25h10M18 36h12" stroke="#D3AE84" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      <span class="brand-word">Israel Donizete<span class="brand-sub">SOCIEDADE INDIVIDUAL DE ADVOCACIA</span></span>
+      <span class="brand-word">Israel Donizete da Silva<span class="brand-sub">SOCIEDADE INDIVIDUAL DE ADVOCACIA</span></span>
     </a>
 
     <a class="aluno-centro top-link-aluno" href="#aluno">Área do aluno</a>
@@ -1978,7 +2026,6 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
           <div class="dropdown">
             <a href="#oab-1fase">OAB 1ª fase</a>
             <a href="#oab-2fase">OAB 2ª fase — Provimento</a>
-            <a href="#nota-2fase">Calculadora de nota da 2ª fase</a>
             <a href="#ouvidoria">Ouvidoria</a>
           </div>
         </li>
@@ -2015,7 +2062,6 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
             <a href="#premios">Prêmios e reconhecimentos</a>
             <a href="#trabalhe-conosco">Trabalhe conosco</a>
             <a href="#filiais">Onde estamos</a>
-            <a href="#redes">Redes sociais e QR Code</a>
             <a href="#" id="linkMidia" target="_blank" rel="noopener" style="display:none">Mídia — canal no YouTube</a>
           </div>
         </li>
@@ -2527,7 +2573,6 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
           <li><a href="#assessoria">Assessoria jurídica</a></li>
           <li><a href="#oab-1fase">OAB 1ª fase</a></li>
           <li><a href="#oab-2fase">OAB 2ª fase (Provimento)</a></li>
-          <li><a href="#nota-2fase">Calculadora de nota da 2ª fase</a></li>
           <li><a href="#concursos-publicos">Concursos Públicos</a></li>
         </ul>
       </div>
@@ -2557,7 +2602,6 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
           <li><a href="#escritorio">O escritório</a></li>
           <li><a href="#equipe">Profissionais</a></li>
           <li><a href="#filiais">Onde estamos</a></li>
-          <li><a href="#redes">Redes sociais e QR Code</a></li>
           <li><a href="#blog-todos">Publicações</a></li>
           <li><a href="#informativos">Informativos e e-books</a></li>
           <li><a href="#avaliacoes">Avaliações</a></li>
@@ -3175,6 +3219,15 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
   }
 
   // ---------- OAB 2ª fase: seções informativas e depoimentos ----------
+  // Calculadora de nota dentro da página do Provimento (2ª fase)
+  async function montarCalc2Embutida(){
+    const box = document.getElementById('oab2Calc'); if (!box) return;
+    let c = null;
+    try{ c = await carregarSiteConfig(); }catch(e){}
+    if (!document.getElementById('oab2Calc')) return;
+    renderCalc2(c || {}, box);
+    if (location.hash === '#nota-2fase') box.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
   async function montarOab2Extras(){
     const box = document.getElementById('oab2Extras'); if (!box) return;
     let o = null;
@@ -3471,16 +3524,17 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
   }
   const calc2Fmt = (n) => (Math.round(n * 100) / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-  function renderCalc2(c){
-    detalheConteudo.style.maxWidth = '1180px';
+  function renderCalc2(c, alvo){
+    const raiz = alvo || detalheConteudo;
+    if (!alvo) detalheConteudo.style.maxWidth = '1180px';
     const k = (c && c.calc2) || {};
     const wa = WA_BASE + encodeURIComponent('Olá! Vim pelo site e tenho uma dúvida sobre a calculadora de nota da 2ª fase.');
     const titulo = k.titulo || 'Calculadora de nota — 2ª fase da OAB';
     const blocos = k.ativo === false ? [] : calc2Parse(k.criterios);
     const minima = Number(k.nota_minima) || 6;
-    const hdr = `${BOTAO_VOLTAR}<div class="nl"><section class="nl-hero" style="margin-bottom:22px"><div><span class="nl-pill">FERRAMENTA PARA CANDIDATOS</span><h1 class="nl-h1">${escapeHtml(titulo)}</h1>${k.subtitulo ? `<p class="nl-lead">${escapeHtml(k.subtitulo)}</p>` : ''}</div><aside class="nl-dark" style="justify-content:center"><div class="nl-dark-tag"><span>Autoavaliação</span></div><p>${escapeHtml(k.aviso || 'Ferramenta de autoavaliação. Ela não substitui a correção oficial da banca nem garante resultado.')}</p></aside></section>`;
+    const hdr = `${alvo ? '' : BOTAO_VOLTAR}<div class="nl"><section class="nl-hero" style="margin-bottom:22px"><div><span class="nl-pill">FERRAMENTA PARA CANDIDATOS</span><${alvo ? 'h2' : 'h1'} class="nl-h1">${escapeHtml(titulo)}</${alvo ? 'h2' : 'h1'}>${k.subtitulo ? `<p class="nl-lead">${escapeHtml(k.subtitulo)}</p>` : ''}</div><aside class="nl-dark" style="justify-content:center"><div class="nl-dark-tag"><span>Autoavaliação</span></div><p>${escapeHtml(k.aviso || 'Ferramenta de autoavaliação. Ela não substitui a correção oficial da banca nem garante resultado.')}</p></aside></section>`;
     if (!blocos.length){
-      detalheConteudo.innerHTML = hdr + `<div class="nl-vazio"><h3>Critérios em preparação</h3><p>Os critérios e pesos desta calculadora ainda não foram publicados. Assim que o Dr. Israel os cadastrar, a calculadora aparece aqui.</p><a class="btn btn-gold" href="${wa}" target="_blank" rel="noopener">Falar pelo WhatsApp</a></div></div>`;
+      raiz.innerHTML = hdr + `<div class="nl-vazio"><h3>Critérios em preparação</h3><p>Os critérios e pesos desta calculadora ainda não foram publicados. Assim que o Dr. Israel os cadastrar, a calculadora aparece aqui.</p><a class="btn btn-gold" href="${wa}" target="_blank" rel="noopener">Falar pelo WhatsApp</a></div></div>`;
       return;
     }
     const chave = 'calc2_v1_' + blocos.length + '_' + blocos.reduce((s, b) => s + b.soma, 0).toFixed(2);
@@ -3491,7 +3545,7 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
     const idk = (bi, ii, si) => bi + '.' + ii + '.' + si;
     const notaBloco = (b, bi) => { let s = 0; b.itens.forEach((it, ii) => it.subs.forEach((sb, si) => { if (marc[idk(bi, ii, si)]) s += sb.p; })); return Math.min(b.max, s); };
     const totalMax = blocos.reduce((s, b) => s + b.max, 0);
-    detalheConteudo.innerHTML = hdr + `
+    raiz.innerHTML = hdr + `
       <div class="nc-lay">
         <div class="nc-lista">${blocos.map((b, bi) => `
           <section class="nc-bloco" data-b="${bi}">
@@ -3517,8 +3571,8 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
       let tot = 0;
       const linhas = blocos.map((b, bi) => {
         const n = notaBloco(b, bi); tot += n;
-        const nb = detalheConteudo.querySelector(`[data-nb="${bi}"]`); if (nb) nb.textContent = calc2Fmt(n);
-        const br = detalheConteudo.querySelector(`[data-bar="${bi}"]`); if (br) br.style.width = (b.max ? Math.min(100, n / b.max * 100) : 0) + '%';
+        const nb = raiz.querySelector(`[data-nb="${bi}"]`); if (nb) nb.textContent = calc2Fmt(n);
+        const br = raiz.querySelector(`[data-bar="${bi}"]`); if (br) br.style.width = (b.max ? Math.min(100, n / b.max * 100) : 0) + '%';
         return [b.titulo, n, b.max];
       });
       document.getElementById('ncTot').textContent = calc2Fmt(tot);
@@ -3533,12 +3587,12 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
       const r = atualizar();
       return `${titulo}${document.getElementById('ncNome').value ? '\nCandidato(a): ' + document.getElementById('ncNome').value : ''}\n\n` + r.linhas.map(l => `${l[0]}: ${calc2Fmt(l[1])} / ${calc2Fmt(l[2])}`).join('\n') + `\n\nNota estimada: ${calc2Fmt(r.tot)} / ${calc2Fmt(totalMax)}\n(Estimativa de autoavaliação, sem valor oficial.)`;
     }
-    detalheConteudo.addEventListener('change', e => { const cb = e.target.closest('input[data-k]'); if (!cb) return; if (cb.checked) marc[cb.dataset.k] = 1; else delete marc[cb.dataset.k]; atualizar(); });
+    raiz.addEventListener('change', e => { const cb = e.target.closest('input[data-k]'); if (!cb) return; if (cb.checked) marc[cb.dataset.k] = 1; else delete marc[cb.dataset.k]; atualizar(); });
     function marcar(bi, v){
       blocos[bi].itens.forEach((it, ii) => it.subs.forEach((sb, si) => { const key = idk(bi, ii, si); if (v) marc[key] = 1; else delete marc[key]; }));
-      detalheConteudo.querySelectorAll(`.nc-bloco[data-b="${bi}"] input[data-k]`).forEach(cb => { cb.checked = !!v; });
+      raiz.querySelectorAll(`.nc-bloco[data-b="${bi}"] input[data-k]`).forEach(cb => { cb.checked = !!v; });
     }
-    detalheConteudo.addEventListener('click', e => {
+    raiz.addEventListener('click', e => {
       const t = e.target.closest('[data-tudo],[data-limpa],[data-gab]'); if (!t) return;
       if (t.dataset.tudo != null){ marcar(+t.dataset.tudo, 1); atualizar(); }
       else if (t.dataset.limpa != null){ marcar(+t.dataset.limpa, 0); atualizar(); }
@@ -3655,10 +3709,18 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
     carregarSiteConfig().then(c => {
       const o = (c && c.ouvidoria) || {}; const lista = Array.isArray(o.valores) ? o.valores : [];
       const t = document.getElementById('ouvTiers'); if (!t) return;
+      const vb = document.getElementById('ouvValor'), vbox = vb ? vb.closest('.servico-bloco') : null;
+      const cardValor = (rotulo, valor, sub) => `<div class="nl-bcard nl-valor"><div><h3>${escapeHtml(rotulo)}</h3>${sub ? `<p>${escapeHtml(sub)}</p>` : ''}</div><b>${valor}</b></div>`;
       if (lista.length){
-        t.innerHTML = lista.map(v => `<div class="nl-bcard"><div><h3>${escapeHtml(v.rotulo)}</h3></div><b style="font-family:'Fraunces',serif;font-size:1.5rem;color:var(--navy-deep)">${v.valor == null ? 'Consulte o escritório' : formatPreco(v.valor)}</b></div>`).join('');
-        const vb = document.getElementById('ouvValor'); if (vb && vb.closest('.servico-bloco') && Number(o.valor) <= 0) vb.closest('.servico-bloco').style.display = o.texto ? '' : 'none';
+        t.innerHTML = lista.map(v => cardValor(v.rotulo, v.valor == null ? 'Sob consulta' : formatPreco(v.valor), '')).join('');
+        if (vbox && Number(o.valor) <= 0) vbox.style.display = o.texto ? '' : 'none';
         if (vb && Number(o.valor) <= 0) vb.style.display = 'none';
+      } else if (Number(o.valor) > 0){
+        t.innerHTML = cardValor('Análise e recurso ao Conselho Federal', formatPreco(o.valor), 'Pagamento por Pix, boleto ou cartão');
+        if (vb) vb.style.display = 'none'; if (vbox && !o.texto) vbox.style.display = 'none';
+      } else {
+        t.innerHTML = `<div class="nl-bcard nl-valor"><div><h3>Valor sob consulta</h3><p>Informe o seu caso no pedido abaixo ou fale com o escritório. O valor é combinado antes de qualquer pagamento.</p></div><a class="nl-mini pri" href="${wa}" target="_blank" rel="noopener">Perguntar o valor</a></div>`;
+        if (vb) vb.style.display = 'none'; if (vbox && !o.texto) vbox.style.display = 'none';
       }
     }).catch(() => {});
   }
@@ -4431,7 +4493,7 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
       `}
 
       ${AREAS_CASO[chave] ? `<div class="servico-bloco servico-caso" id="casoArea"><h2>Fale sobre o seu caso</h2><p class="servico-intro" style="margin:0 0 12px;">Conte em poucas linhas o que aconteceu. Um advogado responde pelo WhatsApp ou e-mail.</p>${casoForm(chave, 'fCaso_' + chave)}</div>` : ''}
-      ${chave === 'oab-2fase' ? '<div id="oab2Extras"></div>' : ''}
+      ${chave === 'oab-2fase' ? '<div id="oab2Calc" class="oab2-calc"></div><div id="oab2Extras"></div>' : ''}
       <div class="servico-cta">
         ${chave === 'oab-1fase' ? '<a class="btn btn-gold" href="#blog-todos-recursos1fase">Ver artigos e recursos</a>' : ''}
         <a class="btn btn-gold" href="${wa}" target="_blank" rel="noopener">Falar com um advogado</a>
@@ -4439,7 +4501,7 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
       </div>
     `;
     if (chave.startsWith('oab-')) montarApoio(document.getElementById('apoioBox'), chave === 'oab-2fase' ? 'a OAB 2ª fase (Provimento)' : 'a OAB 1ª fase e os recursos');
-    if (chave === 'oab-2fase') montarOab2Extras();
+    if (chave === 'oab-2fase'){ montarOab2Extras(); montarCalc2Embutida(); }
     if (chave === 'concursos-publicos' && !(ov && ov.html)) modernizarConcursos(wa);
     if (chave === 'trabalhista'){
       const se = SERVICOS['trabalhista-empresarial'], ove = pagOv('trabalhista-empresarial');
@@ -5682,7 +5744,7 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
         <div class="pc-kpi"><span>Próximo vencimento</span><b>${proxI ? proxI.vencimento.split('-').reverse().join('/') : '—'}</b></div>
       </div>
       ${avisos.length ? `<h3 class="portal-grupo">Avisos e comunicados do escritório</h3><div class="pc-avisos">${avisos.map(a => `<div class="pc-aviso"><b>${escapeHtml(a.titulo)}</b>${a.texto ? `<p>${escapeHtml(a.texto)}</p>` : ''}</div>`).join('')}</div>` : ''}
-      <div class="pc-cad"><div><b>Cadastro vinculado ao portal</b><span>${cliI && cliI.nome ? escapeHtml(cliI.nome) : 'Cadastro ainda não preenchido'}${cliI && cliI.email ? ' · ' + escapeHtml(cliI.email) : ''}</span></div><a class="btn btn-gold" href="#atualizar-dados">Atualizar meus dados</a></div>
+      <div class="pc-cad"><div><b>Cadastro vinculado ao portal</b><span>${cliI && cliI.nome ? escapeHtml(cliI.nome) : 'Cadastro ainda não preenchido'}${cliI && cliI.email ? ' · ' + escapeHtml(cliI.email) : ''}</span></div></div>
       <h3 class="portal-grupo">Atendimento jurídico</h3>
       <div class="portal-cards">
         ${card('portal-processos', '§', 'Acompanhar processo', 'Andamento dos seus processos.')}
@@ -6031,27 +6093,44 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
     function abaPainel(){
       const numBR = (v) => { const n = Number(String(v == null ? '' : v).replace(/[^\d,.-]/g, '').replace(/\.(?=\d{3}(\D|$))/g, '').replace(',', '.')); return isFinite(n) ? n : NaN; };
       const fmtIn = (n) => (Math.round(n * 100) / 100).toFixed(2).replace('.', ',');
-      const botoes = (tipo, id, c, total) => `<div class="pag-formas" data-item="${tipo}${id}" data-total="${Number(total || 0)}">
-        <div class="pag-valor">
-          <label class="pag-valor-rot">Valor que deseja pagar agora (R$) — editável</label>
+      const IC = {
+        pix: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l4 4-4 4-4-4zM12 13l4 4-4 4-4-4zM3 12l3-3 3 3-3 3zM15 12l3-3 3 3-3 3z"/></svg>',
+        online: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>',
+        cartao: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18"/></svg>',
+        boleto: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6v12M7 6v12M10 6v12M14 6v12M17 6v12M20 6v12"/></svg>',
+        dinheiro: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></svg>',
+        ted: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></svg>',
+      };
+      const tile = (attr, ic, tit, desc, extra) => `<button type="button" class="pag-tile${extra ? ' ' + extra : ''}" ${attr}><span class="pag-tile-ico">${IC[ic]}</span><span class="pag-tile-tx"><b>${tit}</b><small>${desc}</small></span></button>`;
+      const botoes = (tipo, id, c, total) => `<div class="pag-formas pag-wiz" data-item="${tipo}${id}" data-total="${Number(total || 0)}">
+        <div class="pag-passo"><span class="pag-num">1</span><div class="pag-passo-corpo">
+          <h5>Quanto você quer pagar agora?</h5>
           <div class="pag-valor-campo"><span>R$</span><input type="text" inputmode="decimal" autocomplete="off" data-valor value="${fmtIn(total || 0)}" aria-label="Valor que deseja pagar agora, em reais"></div>
           <div class="pag-chips">
-            <button type="button" data-chip="1">Total (${formatPreco(total || 0)})</button>
-            <button type="button" data-chip="0.5">50% Entrada (${formatPreco((total || 0) * 0.5)})</button>
-            <button type="button" data-chip="0.25">25% Parcela (${formatPreco((total || 0) * 0.25)})</button>
+            <button type="button" data-chip="1">Total · ${formatPreco(total || 0)}</button>
+            <button type="button" data-chip="0.5">Entrada de 50% · ${formatPreco((total || 0) * 0.5)}</button>
+            <button type="button" data-chip="0.25">Parcela de 25% · ${formatPreco((total || 0) * 0.25)}</button>
             <button type="button" data-chip="0" class="outro">Outro valor</button>
           </div>
-          <input type="text" class="pag-obs" data-obs maxlength="400" placeholder="Observação opcional para este pagamento (ex.: entrada combinada, 1ª parcela, comprovante enviado)…">
+          <input type="text" class="pag-obs" data-obs maxlength="400" placeholder="Observação para o escritório (opcional). Ex.: entrada combinada, 1ª parcela">
           <p class="pag-aviso" data-aviso role="status"></p>
-        </div>
-        ${tipo === 'c' && r.pagamento_online ? `<button class="btn btn-gold" data-pagar="${id}">Pagar online o valor total (cartão${c && c.permite_boleto ? ', boleto' : ''} ou Pix)</button>` : ''}
-        ${r.pix_ativo ? `<button class="btn ${r.pagamento_online && tipo === 'c' ? 'btn-outline' : 'btn-gold'}" data-pix="${tipo}${id}">Pix (QR Code)</button>` : ''}
-        <button class="btn btn-outline" data-forma="cartao">Cartão de crédito</button>
-        <button class="btn btn-outline" data-forma="debito">Cartão de débito</button>
-        <button class="btn btn-outline" data-forma="boleto">Boleto</button>
-        <button class="btn btn-outline" data-forma="dinheiro">Dinheiro</button>
-        ${cfg.contas_ted ? '<button class="btn btn-outline" data-forma="ted">TED / transferência</button>' : ''}
-        <div class="pag-detalhe" style="display:none"></div></div>`;
+        </div></div>
+        <div class="pag-passo"><span class="pag-num">2</span><div class="pag-passo-corpo">
+          <h5>Como você prefere pagar?</h5>
+          <div class="pag-tiles">
+            ${r.pix_ativo ? tile(`data-pix="${tipo}${id}"`, 'pix', 'Pix', 'QR Code e “copia e cola” já com o valor certo', 'dest') : ''}
+            ${tipo === 'c' && r.pagamento_online ? tile(`data-pagar="${id}"`, 'online', 'Cartão ou boleto online', 'Abre o Mercado Pago. Vale para o valor total' + (c && c.permite_boleto ? '' : ''), 'dest') : ''}
+            ${tile('data-forma="cartao"', 'cartao', 'Cartão de crédito', 'O escritório envia o link ou combina com você')}
+            ${tile('data-forma="debito"', 'cartao', 'Cartão de débito', 'Pagamento combinado com o escritório')}
+            ${tile('data-forma="boleto"', 'boleto', 'Boleto', 'O escritório emite e envia para você')}
+            ${tile('data-forma="dinheiro"', 'dinheiro', 'Dinheiro', 'Pagamento presencial no escritório')}
+            ${cfg.contas_ted ? tile('data-forma="ted"', 'ted', 'TED / transferência', 'Mostramos os dados bancários do escritório') : ''}
+          </div>
+        </div></div>
+        <div class="pag-passo"><span class="pag-num">3</span><div class="pag-passo-corpo">
+          <h5>Conclua e avise o escritório</h5>
+          <div class="pag-detalhe"><p class="pag-vazio">Escolha uma forma de pagamento acima. As instruções aparecem aqui.</p></div>
+        </div></div></div>`;
       // lê e valida o valor digitado no cartão da cobrança; devolve {valor, total} ou mostra o aviso
       const lerValor = (box) => {
         const total = Number(box.dataset.total) || 0, av = box.querySelector('[data-aviso]'), v = numBR(box.querySelector('[data-valor]').value);
@@ -6075,11 +6154,11 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
       pane.querySelectorAll('button[data-pagar]').forEach(b => b.addEventListener('click', async () => {
         const bx = b.closest('.pag-formas'), vv = lerValor(bx); if (!vv) return;
         if (Math.abs(vv.valor - vv.total) > 0.005) { bx.querySelector('[data-aviso]').textContent = 'O pagamento online é do valor total (' + formatPreco(vv.total) + '). Para pagar outro valor, use o Pix ou escolha uma forma abaixo e o escritório confirma com você.'; return; }
-        b.disabled = true; const t0 = b.textContent; b.textContent = 'Abrindo…';
+        b.disabled = true; const t0 = b.innerHTML; b.querySelector('b').textContent = 'Abrindo o Mercado Pago…';
         try{
           const d = await apiAluno(`/area-cliente/honorarios/${b.dataset.pagar}/link`, { method: 'POST' });
           if (d && /^https:\/\//i.test(d.url || '')) location.href = d.url; else throw new Error('Não foi possível abrir o pagamento.');
-        }catch(err){ msg.textContent = err.message + (r.pix_ativo ? ' Você pode pagar por Pix (QR Code).' : ''); b.disabled = false; b.textContent = t0; }
+        }catch(err){ msg.textContent = err.message + (r.pix_ativo ? ' Você pode pagar por Pix (QR Code).' : ''); b.disabled = false; b.innerHTML = t0; }
       }));
       pane.querySelectorAll('button[data-pix]').forEach(b => b.addEventListener('click', async () => {
         const box = b.closest('.pag-formas'), det = box.querySelector('.pag-detalhe'), item = b.dataset.pix, vv = lerValor(box); if (!vv) return;
@@ -7283,11 +7362,21 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
         facebook: '<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
         linkedin: '<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>',
         youtube: '<path d="M22.5 6.4a2.8 2.8 0 0 0-1.9-2C18.9 4 12 4 12 4s-6.9 0-8.6.5a2.8 2.8 0 0 0-1.9 2A29 29 0 0 0 1 11.8a29 29 0 0 0 .5 5.3 2.8 2.8 0 0 0 1.9 2c1.7.5 8.6.5 8.6.5s6.9 0 8.6-.5a2.8 2.8 0 0 0 1.9-2 29 29 0 0 0 .5-5.3 29 29 0 0 0-.5-5.4z"/><polygon points="9.8 15 15.5 11.8 9.8 8.5 9.8 15"/>',
-        tiktok: '<path d="M9 12a4 4 0 1 0 4 4V3a5 5 0 0 0 5 5"/>'
+        tiktok: '<path d="M9 12a4 4 0 1 0 4 4V3a5 5 0 0 0 5 5"/>',
+        whatsapp: '<path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.3-1.3-1.8-1-.8.6c-.6-.3-1.4-1.1-1.7-1.7l.6-.8-1-1.8z"/>',
+        email: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
       };
-      const ordem = ['instagram', 'facebook', 'linkedin', 'youtube', 'tiktok'].filter(k => redes[k]);
-      soc.hidden = !ordem.length;
-      soc.innerHTML = ordem.length ? `<h5>Siga-nos nas redes sociais</h5><div class="footer-social-ico">${ordem.map(k => `<a href="${escAttr(redes[k])}" target="_blank" rel="noopener" aria-label="${nomes[k]}" title="${nomes[k]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONES[k]}</svg></a>`).join('')}</div>` : '';
+      let ordem = ['instagram', 'facebook', 'linkedin', 'youtube', 'tiktok'].filter(k => redes[k]);
+      // sem redes cadastradas no painel, o rodapé mostra os canais que já existem (WhatsApp e e-mail)
+      const fallback = !ordem.length;
+      if (fallback){
+        ordem = ['whatsapp', 'email'];
+        redes.whatsapp = WA_BASE + encodeURIComponent('Olá! Vim pelo site e gostaria de falar com o escritório.');
+        redes.email = 'mailto:' + EMAIL_ADV;
+        nomes.whatsapp = 'WhatsApp'; nomes.email = 'E-mail';
+      }
+      soc.hidden = false;
+      soc.innerHTML = ordem.length ? `<h5>${fallback ? 'Fale com o escritório' : 'Siga-nos nas redes sociais'}</h5><div class="footer-social-ico">${ordem.map(k => `<a href="${escAttr(redes[k])}" target="_blank" rel="noopener" aria-label="${nomes[k]}" title="${nomes[k]}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONES[k]}</svg></a>`).join('')}</div>` : '';
     }
   }
   // Menu: novos itens, páginas extras e publicações
@@ -7316,7 +7405,7 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
     ['OAB 1ª fase', '#oab-1fase'], ['Recursos de 1ª fase (artigos)', '#blog-todos-recursos1fase'], ['OAB 2ª fase — Provimento', '#oab-2fase'], ['Concursos Públicos (recurso de prova objetiva)', '#concursos-publicos'], ['Ouvidoria (recurso ao Conselho Federal da OAB)', '#ouvidoria'], ['Livros', '#livros-todos'], ['Cursos', '#cursos-todos'],
     ['Vídeos e Podcast', '#midias'], ['Currículo do Dr. Israel Donizete da Silva', '#curriculo'], ['Perguntas frequentes (FAQ)', '#faq'], ['Agende sua consulta', '#agendar'], ['Declaração de gratuidade de justiça', '#declaracao-gratuidade'], ['Procuração', '#procuracao'], ['Profissionais', '#equipe'], ['Agenda do escritório', '#programacao'], ['Proposta de acordo', '#acordo'], ['Atualize seus dados cadastrais', '#atualizar-dados'], ['Canal de denúncia', '#denuncia'], ['Sugestões e reclamações', '#sugestoes'],
     ['Oportunidades de emprego', '#vagas'], ['Trabalhe conosco (enviar currículo)', '#trabalhe-conosco'], ['Seja parceiro', '#seja-parceiro'], ['Contrato de honorários', '#contrato'], ['Enviar documentos', '#enviar-documentos'],
-    ['Política de Privacidade', '#privacidade'], ['Segurança de dados', '#seguranca'], ['Termos de uso', '#termos'], ['Onde estamos (endereços e mapa)', '#filiais'], ['Redes sociais e QR Code', '#redes'], ['Prêmios e reconhecimentos', '#premios'], ['Informativos e e-books', '#informativos'], ['Área do aluno', '#portal'], ['Acompanhar meu processo', '#portal-processos'],
+    ['Política de Privacidade', '#privacidade'], ['Segurança de dados', '#seguranca'], ['Termos de uso', '#termos'], ['Onde estamos (endereços e mapa)', '#filiais'], ['Prêmios e reconhecimentos', '#premios'], ['Informativos e e-books', '#informativos'], ['Área do aluno', '#portal'], ['Acompanhar meu processo', '#portal-processos'],
   ];
   let INDICE_BUSCA = null;
   async function indiceBusca(){
@@ -7472,8 +7561,8 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
       case 'premios':
         detalheConteudo.innerHTML = cab('SOBRE', 'Prêmios e reconhecimentos', '') + ((c.premios || []).length ? `<div class="ff-premios pag">${c.premios.map(p => `<div class="premio">${p.imagem ? `<img src="${escAttr(p.imagem)}" alt="" loading="lazy" decoding="async">` : '<span class="premio-ico">★</span>'}<b>${escapeHtml(p.titulo)}</b>${p.ano ? `<small>${escapeHtml(p.ano)}</small>` : ''}${p.descricao ? `<p>${escapeHtml(p.descricao)}</p>` : ''}</div>`).join('')}</div>` : '<p class="servico-intro">Em breve, os prêmios e reconhecimentos do escritório aparecerão aqui.</p>'); break;
       case 'filiais': renderFiliais(cab, c); break;
-      case 'redes': renderRedes(c); break;
-      case 'nota-2fase': renderCalc2(c); break;
+      case 'redes': renderFiliais(cab, c); break;
+      case 'nota-2fase': renderServico('oab-2fase'); break;
       case 'escritorios-parceiros': case 'profissionais-parceiros': renderDiretorio(cab, c); break;
       case 'escritorio': renderEscritorio(cab, c); break;
       case 'equipe': renderEquipe(cab, c); break;
@@ -7658,6 +7747,24 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
     document.getElementById('dirBusca').addEventListener('input', pinta);
     pinta();
   }
+  function ligarQrOnde(url){
+    const qrBox = document.getElementById('ondeQr'), bt = document.getElementById('ondeQrBaixar');
+    if (!qrBox) return;
+    try{
+      const q = qrcode(0, 'M'); q.addData(url); q.make();
+      const svg = q.createSvgTag({ cellSize: 6, margin: 2, scalable: true });
+      qrBox.innerHTML = svg;
+      bt.addEventListener('click', () => {
+        const img = new Image();
+        img.onload = () => {
+          const cv = document.createElement('canvas'); cv.width = cv.height = 1024;
+          const cx = cv.getContext('2d'); cx.fillStyle = '#fff'; cx.fillRect(0, 0, 1024, 1024); cx.drawImage(img, 0, 0, 1024, 1024);
+          cv.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'qrcode-israel-donizete.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); });
+        };
+        img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024"'));
+      });
+    }catch(e){ qrBox.textContent = ''; if (bt) bt.hidden = true; }
+  }
   function renderFiliais(cab, c){
     const e = c.escritorio || {};
     const ends = (e.enderecos || []).filter(u => u.endereco || u.nome);
@@ -7678,7 +7785,9 @@ html.leve .hero h1 .pal > span,html.leve .hero p.lead,html.leve .hero-actions,ht
     detalheConteudo.innerHTML = cab('SOBRE', 'Onde estamos', e.descricao ? escapeHtml(e.descricao) : 'Atendimento presencial nas unidades abaixo e online em todo o Brasil.') +
       (ends.length ? `<div class="onde-grid"><div class="onde-lista">${unidades}</div><div class="onde-mapa"><iframe id="mapaOnde" src="${escAttr(embed(ends[0]))}" title="Mapa: onde estamos" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>` : '<p class="servico-intro">Endereços em breve.</p>') +
       `<div class="onde-faixa"><div><b>Horário de atendimento</b><p style="white-space:pre-line;margin:6px 0 0;">${escapeHtml(e.horario || 'Segunda a sexta, das 9h às 17h.\nSábado, domingo e feriados: fechado.')}</p></div><div><b>Atendimento online</b><p style="margin:6px 0 0;">Em todo o Brasil, por vídeo, telefone e WhatsApp.</p></div><a class="btn btn-gold" href="#agendar">Agendar consulta</a></div>` +
+      `<aside class="onde-qr"><div class="qr-caixa" id="ondeQr" role="img" aria-label="QR Code para abrir esta página no celular"></div><div class="onde-qr-txt"><h3>Leve esta página no celular</h3><p>Aponte a câmera do celular para o QR Code e abra o endereço e o mapa na hora. Você também pode baixar a imagem para compartilhar.</p><button type="button" class="btn btn-gold" id="ondeQrBaixar">Baixar QR Code</button></div></aside>` +
       (par ? `<h2 class="sub-h">Escritórios parceiros</h2><div class="filiais">${par}</div>` : '');
+    ligarQrOnde(location.origin + location.pathname + '#filiais');
     detalheConteudo.querySelectorAll('[data-mapa]').forEach(b => b.addEventListener('click', () => {
       const i = +b.dataset.mapa, fr = document.getElementById('mapaOnde');
       detalheConteudo.querySelectorAll('.onde-un').forEach(x => x.classList.toggle('on', +x.dataset.un === i));
